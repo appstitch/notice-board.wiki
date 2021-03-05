@@ -50,5 +50,5 @@ Appstitch is built by software engineers for software engineers. Give us a [shou
 - [ ] Auth
 
 
-**Happy Coding 🍕 ☕️ **
+** Happy Coding 🍕 ☕️ **
 
