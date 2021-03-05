@@ -11,19 +11,12 @@ Appstitch is built by software engineers for software engineers. Give us a [shou
 - [x] Stripe
 - [x] Twilio
 - [ ] SendGrid
-- [ ] Gmail
 
 ### Flutter Release
 
 - [x] Stripe
-- [ ] Twilio
+- [x] Twilio
 - [ ] SendGrid
-- [ ] Gmail
-
-### iOS Release
-
-- [ ] Stripe
-- [ ] Twilio
 
 
 ## Quarter 2
@@ -40,6 +33,8 @@ Appstitch is built by software engineers for software engineers. Give us a [shou
 
 ### iOS Release
 
+- [ ] Stripe
+- [ ] Twilio
 - [ ] SendGrid
 - [ ] Gmail
 - [ ] Mailchimp
@@ -55,5 +50,5 @@ Appstitch is built by software engineers for software engineers. Give us a [shou
 - [ ] Auth
 
 
-**Happy Coding 🍕**
+**Happy Coding 🍕 ☕️ **
 
